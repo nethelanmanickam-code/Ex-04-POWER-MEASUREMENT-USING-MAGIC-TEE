@@ -1,4 +1,7 @@
 # Ex-04-POWER-MEASUREMENT-USING-MAGIC-TEE
+NAME: NETHELAN M
+
+REG.NO.:212225060182
 ## AIM:
 To measure isolation between E and Harms of the magic tee and Demonstrate 3 dB powerdivision in the arm of magic tree.
 
@@ -44,9 +47,13 @@ Isolation measurement (Tabulation)
 
 Measurement of power division (Tabulation)
 
+<img width="1599" height="640" alt="image" src="https://github.com/user-attachments/assets/68a8d4bb-7439-4fb3-ab06-7f0956fb226a" />
+
 ## Analysis of Results: (Write your own)
 
 (Include sample calculations/Display/plot/typical graph)
+
+<img width="1433" height="554" alt="image" src="https://github.com/user-attachments/assets/5e7c2bdb-97b8-48d5-8bda-55d67967fd70" />
 
 ## Conclusions: (Write your Own)
 
@@ -57,3 +64,4 @@ Isolation between E and H arms (dB) = (A1 – A2) dB Coupling between collinear 
 • Check the connections before switching on the kit. • Connections should be done properly. • Observation should be taken properly.
 
 ## Result:
+POWER-MEASUREMENT-USING-MAGIC-TEE
